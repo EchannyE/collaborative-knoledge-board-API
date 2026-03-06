@@ -24,7 +24,7 @@ A RESTful API for a collaborative knowledge board application, built with Node.j
 ### Installation
 1. **Clone the repository:**
    ```
-   git clone <repo-url>
+   git clone <https://github.com/EchannyE/collaborative-knoledge-board-API.git>
    cd collaborative knoledge board API
    ```
 2. **Install dependencies:**
